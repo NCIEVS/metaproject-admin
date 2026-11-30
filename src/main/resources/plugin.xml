@@ -14,12 +14,24 @@
 		<class value="org.protege.editor.owl.ui.OWLWorkspaceViewsTab"/>
 		-->
 		<index value="Y"/>
+		<protegeDefaultTab value="true"/>
 		<editorKitId value="OWLEditorKit"/>
 		<instantiationType value="eager"/>
 		<defaultViewConfigFileName value="viewconfig-admin.xml"/>
 	</extension>
 
 	
+	<!-- Menus -->
+
+	<!-- Protégé no longer ships a Server > Login item, so the admin app contributes its own. -->
+	<extension id="ServerLogin"
+			   point="org.protege.editor.core.application.EditorKitMenuAction">
+		<name value="Login"/>
+		<path value="org.protege.editor.owl.client.Server/SlotA-G"/>
+		<editorKitId value="OWLEditorKit"/>
+		<class value="org.protege.editor.owl.client.action.LoginAction"/>
+	</extension>
+
 	<!-- Admin Tab Views -->
 
 	<extension id="UserView"

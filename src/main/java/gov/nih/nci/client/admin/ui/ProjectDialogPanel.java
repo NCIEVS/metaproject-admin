@@ -233,7 +233,7 @@ public class ProjectDialogPanel extends JPanel implements VerifiedInputEditor {
                 }
             }
             if (e.getSource() == optionsBtn) {
-                optionsFile = UIUtil.openFile(ProjectDialogPanel.this.getRootPane(), "Choose file to upload", "JSON File", UIHelper.OWL_EXTENSIONS);
+                optionsFile = UIUtil.openFile(ProjectDialogPanel.this.getRootPane(), "Choose file to upload", "JSON File", Collections.singleton("json"));
                 if (optionsFile != null) {
                 	optionsSelectionLbl.setText(optionsFile.getName());
                     handleValueChange();
